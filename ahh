@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vanta V1</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg">
+    <div class="grain"></div>
+    <div class="glow glow-a"></div>
+    <div class="glow glow-b"></div>
+  </div>
+
+  <header class="nav">
+    <div class="brand">
+      <div class="logo"></div>
+      <div class="brandtext">
+        <div class="name">Vanta <span class="v1">V1</span></div>
+        <div class="tag">Dark. Fast. Clean.</div>
+      </div>
+    </div>
+
+    <nav class="links">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#setup">Setup</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="actions">
+      <a class="btn ghost" href="#" id="discordBtn">Discord</a>
+      <a class="btn" href="#" id="downloadBtn">Download</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="chip">⚡ v1 — beta rollout</div>
+
+      <h1>Vanta <span class="accent">V1</span></h1>
+      <p class="sub">
+        A clean macro client with a real license system. Smooth UI, fast setup, and keys that just work.
+      </p>
+
+      <div class="cta">
+        <a class="btn big" href="#" id="downloadBtn2">Download Now</a>
+        <a class="btn ghost big" href="#pricing">Learn More</a>
+      </div>
+
+      <div class="stats">
+        <div class="stat">✅ Virus-Free</div>
+        <div class="stat">🟢 Stable Auth</div>
+        <div class="stat">Windows 10 / 11</div>
+      </div>
+    </section>
+
+    <section id="features" class="panel">
+      <div class="panelHead">
+        <div class="kicker">FEATURES</div>
+        <h2>Built to feel premium.</h2>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Glossy UI</h3>
+          <p>Dark glass styling with subtle orange glow.</p>
+        </div>
+        <div class="card">
+          <h3>Instant Activation</h3>
+          <p>Enter a key once. Done.</p>
+        </div>
+        <div class="card">
+          <h3>Protected Flow</h3>
+          <p>Server-based validation + webhook logging.</p>
+        </div>
+        <div class="card">
+          <h3>Clean Updates Path</h3>
+          <p>Room for a real updater when you’re ready.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="panel">
+      <div class="panelHead">
+        <div class="kicker">PRICING</div>
+        <h2>Get your key.</h2>
+        <p class="muted">Pick a plan. Keys unlock the full engine.</p>
+      </div>
+
+      <div class="pricing">
+        <div class="priceCard">
+          <h3>Weekly</h3>
+          <div class="small">1 week access</div>
+          <div class="price">$4.99</div>
+          <ul>
+            <li>Full access</li>
+            <li>Community support</li>
+            <li>Fast setup</li>
+          </ul>
+          <button class="btn wide" data-plan="weekly">Get Weekly Key</button>
+        </div>
+
+        <div class="priceCard">
+          <h3>Monthly</h3>
+          <div class="small">1 month access</div>
+          <div class="price">$9.99</div>
+          <ul>
+            <li>Everything in Weekly</li>
+            <li>Priority support</li>
+            <li>Unlimited profiles</li>
+          </ul>
+          <button class="btn wide" data-plan="monthly">Get Monthly Key</button>
+        </div>
+
+        <div class="priceCard popular">
+          <div class="badge">Most Popular</div>
+          <h3>Yearly</h3>
+          <div class="small">1 year access</div>
+          <div class="price">$49.99</div>
+          <ul>
+            <li>Best value</li>
+            <li>Dedicated support</li>
+            <li>Early feature access</li>
+          </ul>
+          <button class="btn wide" data-plan="yearly">Get Yearly Key</button>
+        </div>
+
+        <div class="priceCard lifetime">
+          <h3>Lifetime</h3>
+          <div class="small">forever access</div>
+          <div class="price">$99.99</div>
+          <ul>
+            <li>One payment</li>
+            <li>Lifetime updates</li>
+            <li>Founder badge</li>
+          </ul>
+          <button class="btn wide hot" data-plan="lifetime">Get Lifetime Key</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="setup" class="panel">
+      <div class="panelHead">
+        <div class="kicker">SETUP</div>
+        <h2>Up and running fast.</h2>
+        <p class="muted">Download → Activate → Configure → Go.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="stepNum">01</div>
+          <h3>Download</h3>
+          <p>Grab the latest build. No installer needed.</p>
+        </div>
+        <div class="step">
+          <div class="stepNum">02</div>
+          <h3>Activate</h3>
+          <p>Enter your key on first launch.</p>
+        </div>
+        <div class="step">
+          <div class="stepNum">03</div>
+          <h3>Configure</h3>
+          <p>Profiles, keybinds, and settings.</p>
+        </div>
+        <div class="step">
+          <div class="stepNum">04</div>
+          <h3>Automate</h3>
+          <p>Run clean, consistent macros.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="panel">
+      <div class="panelHead">
+        <div class="kicker">FAQ</div>
+        <h2>Quick answers.</h2>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>How do I get a key?</summary>
+          <p>Click a plan. After purchase, you’ll get a license key to activate Vanta.</p>
+        </details>
+        <details>
+          <summary>Does Vanta require admin?</summary>
+          <p>No — it’s designed to run normally on Windows.</p>
+        </details>
+        <details>
+          <summary>Where’s support?</summary>
+          <p>Discord button in the top-right.</p>
+        </details>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="muted">© <span id="year"></span> Vanta V1</div>
+      <a class="muted link" href="#" id="discordBtn2">Discord</a>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
